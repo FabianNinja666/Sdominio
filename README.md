@@ -1,7 +1,8 @@
+HEAD
 [![](https://i.imgur.com/E8Kj69Y.png)](https://kernc.github.io/backtesting.py/)
 
 Backtesting.py
-==============
+
 [![Build Status](https://img.shields.io/github/actions/workflow/status/kernc/backtesting.py/ci.yml?branch=master&style=for-the-badge)](https://github.com/kernc/backtesting.py/actions)
 [![Code Coverage](https://img.shields.io/codecov/c/gh/kernc/backtesting.py.svg?style=for-the-badge&label=Covr)](https://codecov.io/gh/kernc/backtesting.py)
 [![Source lines of code](https://img.shields.io/endpoint?url=https%3A%2F%2Fghloc.vercel.app%2Fapi%2Fkernc%2Fbacktesting.py%2Fbadge?filter=.py%26format=human&style=for-the-badge&label=SLOC&color=green)](https://ghloc.vercel.app/kernc/backtesting.py)
@@ -18,13 +19,13 @@ Backtest trading strategies with Python.
 [YouTube]: https://www.youtube.com/results?q=%22backtesting.py%22
 
 Installation
-------------
+
 
     $ pip install backtesting
 
 
 Usage
------
+
 ```python
 from backtesting import Backtest, Strategy
 from backtesting.lib import crossover
@@ -96,7 +97,7 @@ Find more usage examples in the [documentation].
 
 
 Features
---------
+
 * Simple, well-documented API
 * Blazing fast execution
 * Built-in optimizer
@@ -110,7 +111,7 @@ Features
 
 
 Bugs
-----
+
 Before reporting bugs or posting to the
 [discussion board](https://github.com/kernc/backtesting.py/discussions),
 please read [contributing guidelines](CONTRIBUTING.md), particularly the section
@@ -118,8 +119,12 @@ about crafting useful bug reports and ```` ``` ````-fencing your code. We thank 
 
 
 Alternatives
-------------
+
 See [alternatives.md] for a list of alternative Python
 backtesting frameworks and related packages.
 
 [alternatives.md]: https://github.com/kernc/backtesting.py/blob/master/doc/alternatives.md
+
+# Sdominio
+Script Termux
+44198758521254505197f77c478ea08d2ea09a92
